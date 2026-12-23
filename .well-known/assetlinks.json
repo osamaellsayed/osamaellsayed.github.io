@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.osamaellsayed.patienttracker",
+        "sha256_cert_fingerprints": ["60:48:87:3D:61:27:DC:C1:94:CE:41:AC:8F:28:73:7B:94:75:51:36:18:A9:48:1C:5E:1A:EE:39:46:46:8F:DE"]
+      }
+    }]
